@@ -1,0 +1,388 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{fancybox}
+\usepackage{fancyhdr}
+\usepackage{amsthm}
+\usepackage{mathrsfs}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{textcomp}
+\usepackage{lmodern}
+\usepackage[tikz]{bclogo}
+\usepackage{lipsum}
+\usepackage{fncychap}
+\usepackage[colorlinks=true, linkcolor=black]{hyperref}
+\usepackage{float}
+\usepackage{listings}
+\usepackage{enumerate}
+\usepackage[strict]{changepage}
+\usepackage{ragged2e}
+\usepackage{colortbl}
+\usepackage{afterpage}
+\usepackage{url} % Ajouté pour gérer les liens internet proprement
+
+\newcommand\myemptypage{
+    \null
+    \thispagestyle{empty}
+    \addtocounter{page}{-1}
+    \newpage
+}
+
+\pagestyle{fancy}
+\renewcommand{\headrulewidth}{1pt}
+\renewcommand{\footrulewidth}{1pt}
+\fancyfoot[C]{\thepage} 
+\fancyfoot[L]{UCAO-UUT}
+\fancyfoot[R]{2024/2025}
+
+\begin{document}
+
+\begin{titlepage}
+   \begin{sffamily}
+    \begin{center}
+     
+         \hspace*{0cm}
+	     \includegraphics[width=3cm]{ucao.png}
+
+              \vfill
+                \textsc {\large{ UCAO-UUT}}\\[1.6cm]
+     
+                  \texttt{ Licence 3 \\ (MI)}\\[1.0cm]
+     
+     \texttt \textbf{\textcolor{blue}{Projet TP STATS}} \\[1.0cm]
+     
+     \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \\ [0.3cm] {\huge \bfseries LA POLLUTION DE L'AIR}\\ [0.3cm] \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \\ [0.4cm] 
+     
+     \begin{minipage}{0.8\textwidth}
+      \begin{flushleft} \large
+        \emph{RÉALISÉ PAR : Living ASSOGBA}\\
+      \end{flushleft}
+     \end{minipage}
+
+     \begin{minipage}{0.8\textwidth}
+      \begin{flushright} \large
+      \emph{Professeur :}\\
+       \textsc{Dr  KPIZIM }\\
+      \end{flushright}
+     \end{minipage}\\[1.0cm]
+     
+     \vfill
+     {\large 2024-2025}
+  
+    \end{center}
+   \end{sffamily}
+\end{titlepage}
+
+%-----------------------------------------
+% Génération AUTOMATIQUE de la table des matières
+\tableofcontents
+\newpage
+
+\section{Introduction}
+La pollution de l'air est devenue l'un des défis environnementaux les plus pressants de notre époque, affectant la santé humaine, la biodiversité et le climat mondial. Chaque jour, des milliards de tonnes de polluants sont libérés dans l'atmosphère, provenant principalement des activités industrielles, des transports, de l'agriculture et même de nos propres foyers. Dans la suite de notre devoir, nous examinerons les différentes sources de pollution de l'air, ses effets dévastateurs sur la santé humaine et l'environnement, ainsi que les mesures urgentes que nous devons prendre pour inverser cette tendance et préserver la qualité de l'air pour les générations futures. Nous ferons par ailleurs des prévisions à base des données recueillies sur le taux probable de pollution dans les années à venir.
+
+\section{Causes}
+Comme dit dans l’introduction, la pollution de l'air est causée par une variété de sources et de facteurs, qui émettent des substances nocives dans l'atmosphère. Voici quelques-unes des principales causes de la pollution de l'air :
+
+\begin{itemize}
+    \item Émissions des véhicules à moteur : Les voitures, les camions, les motos et autres véhicules à moteur utilisant des carburants fossiles émettent des polluants atmosphériques tels que les oxydes d'azote (NOx), les hydrocarbures, les particules fines (PM2,5) et le monoxyde de carbone (CO).
+    \item Industrie : Les activités industrielles telles que la production d'énergie, la fabrication, le raffinage du pétrole and la production de produits chimiques émettent des polluants atmosphériques tels que le dioxyde de soufre (SO2), les oxydes d'azote (NOx), les particules fines et les composés organiques volatils (COV).
+    \item Agriculture : L'agriculture contribue également à la pollution de l'air, principalement par les émissions d'ammoniac (NH3) provenant des engrais chimiques et des déjections animales. Ces émissions peuvent former des particules fines et contribuer à la formation de smog.
+    \item Combustion de combustibles fossiles : La combustion de combustibles fossiles tels que le charbon, le pétrole et le gaz naturel pour la production d'électricité, le chauffage domestique et industriel, ainsi que d'autres utilisations, émet des polluants atmosphériques tels que le dioxyde de soufre, les oxydes d'azote, les particules fines et le CO2.
+    \item Déforestation et incendies de forêt : La déforestation et les incendies de forêt contribuent à la pollution de l'air en libérant des particules fines, des gaz toxiques et des composés organiques dans l’atmosphère.
+    \item Utilisation de produits chimiques et de solvants : Les activités domestiques, commerciales et industrielles qui utilisent des produits chimiques et des solvants peuvent émettre des COV, qui contribuent à la formation de smog et à la pollution de l'air intérieur.
+    \item Déchets : La combustion de déchets solides, notamment les déchets municipaux et les déchets agricoles, peut également contribuer à la pollution de l'air en émettant des polluants atmosphériques.
+\end{itemize}
+Généralement ces causes conduisent aux émissions de gaz nocifs notamment le CO2 donc à la pollution de l’air.
+
+\section{Effets}
+La pollution de l'air a de nombreux effets néfastes sur la santé humaine, l'environnement et les écosystèmes. Voici quelques-uns des principaux effets :
+
+\begin{itemize}
+    \item Problèmes de santé : La pollution de l'air est liée à de nombreux problèmes de santé, notamment les maladies respiratoires comme l'asthme, la bronchite chronique, les infections des voies respiratoires, les allergies et les maladies cardiovasculaires. Les particules fines et les gaz toxiques présents dans l'air peuvent pénétrer profondément dans les poumons et le système circulatoire, causant des dommages à long terme.
+    \item Mortalité prématurée : L'exposition à long terme à des niveaux élevés de pollution de l'air est associée à une augmentation du risque de mortalité prématurée. Les particules fines et d'autres polluants atmosphériques peuvent entraîner des maladies graves, augmentant ainsi le nombre de décès, en particulier chez les populations vulnérables telles que les enfants, les personnes âgées et les personnes souffrant de maladies préexistantes.
+    \item Impact sur l'environnement : La pollution de l'air a des effets néfastes sur les écosystèmes terrestres, aquatiques et marins. Les pluies acides, causées par les émissions de dioxyde de soufre et d'oxydes d'azote, peuvent endommager les sols, les forêts et les cours d'eau, entraînant la perte de biodiversité et la destruction des habitats naturels.
+    \item Changements climatiques : Certains polluants atmosphériques, tels que le dioxyde de carbone (CO2) et les gaz à effet de serre, contribuent au réchauffement climatique en piégeant la chaleur dans l'atmosphère. L'augmentation des températures mondiales entraînant des changements climatiques, tels que l'élévation du niveau de la mer, les événements météorologiques extrêmes et la perturbation des écosystèmes naturels.
+    \item Dommages aux bâtiments et aux infrastructures : La pollution de l'air peut causer des dommages aux bâtiments, aux monuments historiques et aux infrastructures en raison de la corrosion et de la dégradation des matériaux. Les particules fines et les gaz atmosphériques peuvent endommager les surfaces et altérer l'apparence des structures architecturales.
+\end{itemize}
+En résumé, la pollution de l'air a des conséquences graves et généralisées sur la santé humaine, l'environnement et le climat. Il est essentiel de prendre des mesures efficaces pour réduire les émissions de polluants atmosphériques et protéger la qualité de l'air pour les générations présentes et futures.
+
+\section{Mesures à prendre pour limiter les dégâts}
+Pour éviter les dommages de la pollution de l'air et réduire ses effets néfastes sur la santé humaine, l'environnement et le climat, voici quelques mesures importantes à prendre :
+
+\begin{itemize}
+    \item Promouvoir les énergies propres et renouvelables : Investir dans les énergies renouvelables telles que le solaire, l'éolien et l'hydroélectricité peut contribuer à réduire les émissions de polluants atmosphériques provenant de la combustion de combustibles fossiles pour la production d’électricité.
+    \item Améliorer l'efficacité énergétique : Encourager l'efficacité énergétique dans les secteurs industriel, résidentiel et commercial peut réduire la demande d'énergie et diminuer les émissions de polluants atmosphériques associées à la production et à l'utilisation d'énergie.
+    \item Promouvoir les transports propres : Encourager l'utilisation des transports en commun, des véhicules électriques et des modes de transport alternatifs tels que le vélo et la marche peut réduire les émissions de gaz à effet de serre et de polluants atmosphériques provenant des véhicules à moteur.
+    \item Adopter des normes d'emission plus strictes : Mettre en œuvre des normes d'émission plus strictes pour les véhicules, les industries et les installations de combustion peut réduire les émissions de polluants atmosphériques et améliorer la qualité de l'air.
+    \item Promouvoir des pratiques agricoles durables : Encourager l'utilisation de techniques agricoles durables, telles que la gestion des nutriments et des déchets, peut réduire les émissions d'ammoniac et d'autres polluants atmosphériques associées à l'agriculture.
+    \item Contrôler les émissions industrielles : Mettre en place des technologies de contrôle des émissions telles que les filtres à particules, les systèmes de désulfuration et les catalyseurs peut réduire les émissions de polluants atmosphériques provenant des installations industrielles.
+    \item Promouvoir la sensibilisation et l'éducation : Sensibiliser le public aux dangers de la pollution de l'air et promouvoir des comportements respectueux de l'environnement, tels que la réduction de la consommation d'énergie et l'utilisation de modes de transport durables, peut contribuer à réduire les émissions de polluants atmosphériques.
+    \item Collaboration internationale : Coopérer au niveau international pour élaborer et mettre en œuvre des politiques et des accords visant à réduire les émissions de polluants atmosphériques et à protéger la qualité de l'air à l'échelle mondiale.
+\end{itemize}
+En adoptant ces mesures et en travaillant ensemble à l'échelle locale, nationale et internationale, il est possible de réduire les dommages de la pollution de l'air et de créer un environnement plus sain et plus durable pour tous.
+
+\section{Simulation}
+
+\subsection{Données}
+La recherche de données pour notre étude concernant la pollution nous a amené sur le site de la banque mondiale pour y recueillir les données durant la période de \textbf{1990} à \textbf{2020}.
+
+En effet, en considérant que le taux d’émission de CO2 nous permet aisément de mieux comprendre la pollution de l’air nous avons recueilli le taux d’émission de CO2 de chaque pays dans cet intervalle de temps. Dans notre étude, nous avons préalablement calculé les taux moyens d’émission de CO2 sur chaque année.
+\newpage
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+Numéro & Année & Taux moyen (kt) \\
+\hline
+1 & 1990 & 746393.147 \\
+2 & 1991 & 749290.688 \\
+3 & 1992 & 748382.443 \\
+4 & 1993 & 752294.227 \\
+5 & 1994 & 753587.063 \\
+6 & 1995 & 777758.605 \\
+7 & 1996 & 792361.355 \\
+8 & 1997 & 804736.572 \\
+9 & 1998 & 810121.387 \\
+10 & 1999 & 812652.452 \\
+11 & 2000 & 839261.440 \\
+12 & 2001 & 856594.813 \\
+13 & 2002 & 872627.248 \\
+14 & 2003 & 921097.512 \\
+15 & 2004 & 969928.762 \\
+16 & 2005 & 1014383.229 \\
+17 & 2006 & 1056514.435 \\
+18 & 2007 & 1101863.585 \\
+19 & 2008 & 1116745.828 \\
+20 & 2009 & 1113776.717 \\
+21 & 2010 & 1186057.158 \\
+22 & 2011 & 1234898.814 \\
+23 & 2012 & 1256484.783 \\
+24 & 2013 & 1284271.920 \\
+25 & 2014 & 1291332.453 \\
+26 & 2015 & 1281864.287 \\
+27 & 2016 & 1286261.709 \\
+28 & 2017 & 1310593.157 \\
+29 & 2018 & 1348717.510 \\
+30 & 2019 & 1352263.406 \\
+31 & 2020 & 1299281.782 \\
+\hline
+\end{tabular}
+\caption{Taux moyens pour les années 1990-2020}
+\label{tab:taux-moyens}
+\end{table}
+\newpage
+
+\subsection{Représentation}
+
+\subsubsection{Nuage de points}
+Ci dessous, voici la représentation des nuages de points avec en abscisse les années sur lesquelles ont été réalisées les analyses et en ordonnée le taux d’émission de CO2.
+\newpage
+\begin{figure}[h]
+	\begin{center}
+		\includegraphics[width=0.7\textwidth]{nuage.png}
+	\end{center}
+	\caption{Nuage de points}
+\end{figure}
+\newpage
+
+\subsubsection{Courbe de régression avec la loi de Verhulst}
+La loi de Verhulst est utilisée pour modéliser la croissance d'une population ou d'un phénomène limité par des facteurs environnementaux. Dans notre contexte, elle est utilisée pour modéliser les émissions de CO2. Voici la formulation utilisée pour nos données :
+
+\[
+P(t) = \frac{K}{1 + A e^{-rt}}
+\]
+
+où :
+\begin{itemize}
+    \item \( P(t) \) : Taux moyen d'émission de CO2 à l'année \( t \)
+    \item \( \hat{A} \) : Estimateur de l'inverse de la valeur initiale des émissions de CO2
+    \item \( \hat{K} \) : Estimateur de la capacité limite de l'environnement en termes d'émissions de CO2
+    \item \( \hat{r} \) : Estimateur du taux de croissance intrinsèque des émissions de CO2
+    \item \( t \) : Temps (année)
+\end{itemize}
+
+Paramètres estimés :
+\begin{itemize}
+    \item \(\hat{A} = 2.6457845\)
+    \item \(\hat{K} = 237.76985\)
+    \item \(\hat{r} = 0.0427119\)
+\end{itemize}
+
+On a alors le graphique suivant :
+\newpage
+\begin{figure}[h]
+	\begin{center}
+		\includegraphics[width=0.5\textwidth]{ver.png}
+	\end{center}
+	\caption{Courbe de la loi de Verhulst}
+\end{figure}
+\newpage
+
+\subsubsection{Courbe de régression avec la loi de Gumbel}
+La loi de Gumbel est souvent utilisée pour modéliser des valeurs extrêmes, comme les crues des rivières, les températures maximales, etc. Voici la formulation utilisée pour nos données :
+
+\[ 
+F(x) = \exp \left( -\exp \left( -\frac{X - \hat{\mu}}{\hat{\beta}} \right) \right) 
+\]
+
+Où :
+\begin{itemize}
+    \item \( F(x) \) : Taux moyen d’émission de CO2 à l’année \( t \)
+    \item \( \hat{\mu} \) : Estimateur de la moyenne des valeurs extrêmes des émissions de CO2
+    \item \( \hat{\beta} \) : Estimateur de l’échelle des valeurs extrêmes des émissions de CO2
+\end{itemize}
+
+Les valeurs estimées des paramètres sont :
+\begin{itemize}
+    \item \( \hat{\mu} = 95.183693 \)
+    \item \( \hat{\beta} = 95.48072 \)
+\end{itemize}
+
+On a alors le graphique suivant :
+\newpage
+\begin{figure}[h]
+	\begin{center}
+		\includegraphics[width=0.7\textwidth]{gumbel.png}
+	\end{center}
+	\caption{Courbe de la loi de Gumbel}
+\end{figure}
+\newpage
+
+\subsection{Observations}
+De ces deux lois étudiées celle qui convient mieux pour l’ajustement de nos données est la loi logistique de Verhulst car le résidu R de la loi de de Verhulst (0.00058816411) est inférieure au résidu R2 de la loi de Gumbel (0.0006195).
+
+\[ R < R^2 \]
+
+On utilisera alors dans la suite de notre travail le modèle logistique de Verhulst pour faire l’ajustement et les prévisions.
+
+\subsection{Prévisions}
+Avec le modèle de la loi de Verhulst, on peut dans les années à venir s’attendre à une hausse du taux d’émission de CO2 avec une moyenne mondiale pouvant atteindre 2 000 000 kt d’ici 2050. Il est dès lors crucial d’envisager des solutions radicales pour protéger notre environnement et limiter l’émission de ces gaz qui polluent l'air.
+\newpage
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Numéro} & \textbf{Année} & \textbf{Taux prévu (x 10 000 kt)} \\
+\hline
+34 & 2024 & 149.22516 \\
+35 & 2025 & 151.58548 \\
+36 & 2026 & 153.91823 \\
+37 & 2027 & 156.22181 \\
+38 & 2028 & 158.4947 \\
+39 & 2029 & 160.73548 \\
+40 & 2030 & 162.94283 \\
+41 & 2031 & 165.11551 \\
+42 & 2032 & 167.25241 \\
+43 & 2033 & 169.3525 \\
+44 & 2034 & 171.41487 \\
+45 & 2035 & 173.43868 \\
+46 & 2036 & 175.42321 \\
+47 & 2037 & 177.36785 \\
+48 & 2038 & 179.27206 \\
+49 & 2039 & 181.1354 \\
+50 & 2040 & 182.95754 \\
+51 & 2041 & 184.73822 \\
+52 & 2042 & 186.47726 \\
+53 & 2043 & 188.17459 \\
+54 & 2044 & 189.83019 \\
+55 & 2045 & 191.44413 \\
+56 & 2046 & 193.01655 \\
+57 & 2047 & 194.54764 \\
+58 & 2048 & 196.03768 \\
+59 & 2049 & 197.48698 \\
+60 & 2050 & 198.89593 \\
+\hline
+\end{tabular}
+\end{table}
+\newpage
+
+\section{Intervalle de Confiance}
+L'intervalle de confiance à 95\% pour les prévisions de 2024 à 2050 est donné par :
+Pour estimer l'intervalle de confiance autour de nos prévisions de la moyenne du taux d'émission du CO\textsubscript{2} de 2024 à 2050 avec un risque \( \alpha = 5\% \) de se tromper sachant que (\( n < 30 \)) et que la variance (\( \sigma \)) est inconnue :
+\[
+\text{IC} (\mu)_{95\%}= \left[\bar{X} - Z_{5\%} \cdot \frac{S_n}{\sqrt{n}}, \bar{X} + Z_{5\%} \cdot \frac{S_n}{\sqrt{n}}\right]
+\]
+
+Où :
+\begin{itemize}
+\item \( \bar{X} \) : Moyenne des taux d'émission de CO\textsubscript{2} prévus
+\item \( Z_{5\%} \) : Valeur critique de Student pour un niveau de confiance de \( 5\% \)
+\item \( S_n \) : Écart-type des taux d'émission de CO\textsubscript{2} prévus
+\item \( n \) : Nombre d'années (27 dans notre cas)
+\end{itemize}
+
+Les valeurs calculées sont présentées dans les tableaux suivants.
+\newpage
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|c|c|}
+\hline
+Année & IC des Taux prévus à 95\% (x 10 000 kt) \\
+\hline
+2024 & [142.89465 ; 155.55566] \\
+2025 & [145.25497 ; 157.91598] \\
+2026 & [147.58772 ; 160.24874] \\
+2027 & [149.89131 ; 162.55232] \\
+2028 & [152.1642 ; 164.82521] \\
+2029 & [154.40498 ; 167.06599] \\
+2030 & [156.61232 ; 169.27333] \\
+2031 & [158.785 ; 171.44602] \\
+2032 & [160.92191 ; 173.58292] \\
+2033 & [163.022 ; 175.68301] \\
+2034 & [165.08436 ; 177.74537] \\
+2035 & [167.10817 ; 179.76918] \\
+2036 & [169.09271 ; 181.75372] \\
+2037 & [171.03734 ; 183.69835] \\
+2038 & [172.94155 ; 185.60256] \\
+2039 & [174.80489 ; 187.46591] \\
+2040 & [176.62703 ; 189.28805] \\
+2041 & [178.40771 ; 191.06872] \\
+2042 & [180.14676 ; 192.80777] \\
+2043 & [181.84409 ; 194.5051] \\
+2044 & [183.49969 ; 196.1607] \\
+2045 & [185.11363 ; 197.77464] \\
+2046 & [186.68604 ; 199.34705] \\
+2047 & [188.21713 ; 200.87815] \\
+2048 & [189.70717 ; 202.36818] \\
+2049 & [191.15648 ; 203.81749] \\
+2050 & [192.56543 ; 205.22644] \\
+\hline
+\end{tabular}
+\caption{Intervalles de confiance à 95\% des taux prévus pour les années 2024-2050}
+\label{tab:intervalles_confiance}
+\end{table}
+\newpage
+
+\section{Difficultés rencontrées}
+\begin{itemize}
+\item La collecte et le traitement des données historiques sur les émissions de CO\textsubscript{2}, notamment leur fiabilité et leur cohérence.
+\item La sélection du modèle mathématique le plus adapté pour les prédictions futures, nécessitant des ajustements constants et des vérifications de l'adéquation du modèle.
+\item Les limitations techniques liées à la présentation visuelle des données et des prévisions dans un format LaTeX.
+\item La communication efficace des résultats et des recommandations de manière compréhensible pour un public non spécialiste.
+\end{itemize}
+
+\section{Annexes et Bibliographie}
+Voici les références utilisées :
+\begin{itemize}
+\item Organisation Mondiale de la Santé, 2022. Impact de la pollution de l'air sur la santé. Disponible à l'adresse : \url{https://www.who.int/health-topics/air-pollution}
+\item Banque Mondiale, 2023. Rapport sur l'environnement mondial. Disponible à l'adresse : \url{https://donnees.banquemondiale.org/indicator/EN.ATM.CO2E.KT}
+\item KPIZIM, Cours de TP Statistiques Avancées, Université Catholique de l'Afrique de l'Ouest.
+\item KPIZIM, Cours de Statistiques Inférentielles, Université Catholique de l'Afrique de l'Ouest.
+\item KPIZIM, Cours de Statistiques Inférentielles Avancées, Université Catholique de l'Afrique de l'Ouest.
+\end{itemize}
+
+\section{Conclusion}
+Chaque jour, nous respirons un air de plus en plus vicié, un cocktail toxique de polluants émanant de sources variées telles que les usines, les véhicules et même nos propres foyers. La pollution de l'air, un problème omniprésent dans notre monde moderne, constitue une menace silencieuse mais pernicieuse pour notre santé et notre environnement. À mesure que les activités humaines augmentent, la qualité de l'air se détériore, exposant des millions de personnes à des risques accrus de maladies respiratoires, cardiovasculaires et même de cancer.
+
+Au terme de notre travail, nous pouvons affirmer qu’à moins que des solutions telles que les sensibilisations et l’utilisation de nouvelles sources d’énergie soient prises pour limiter la pollution de l’air, on s’attend à ce que le taux d’émission de CO2 augmente d’années en années.
+
+\end{document}
